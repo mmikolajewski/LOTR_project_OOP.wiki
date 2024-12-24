@@ -20,6 +20,23 @@ Dodatkowe umiejętności
 
 
 # Umiejętności
-## 
+## Rybołówstwo
+## Kucie mieczy
+## Obsługa łuku
+
+## Jazda konna
+## Wargowie
+## Pająki
+
+## Szpiegostwo
+## Poznawanie świata
+## Przywództwo
+
+## Walka
+## Obrona
+## Fortyfikacja
+
+
+
 
 
