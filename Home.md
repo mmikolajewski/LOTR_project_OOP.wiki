@@ -1,5 +1,19 @@
 Welcome to the LOTR_project_OOP wiki!
 
+# Aktywności (Themes) ANDROIDA
+    Overview - Podgląd
+    Goods - Surowce
+    Politics - Polityka
+    University - Uniwersytet
+    Tavern - Tawerna
+    Defense - Straże
+    Team - Drużyna
+    Goods settings - Ustawienia surowców
+    Development - Rozwój
+    Expeditions - Wyprawy
+    World - Śródziemie
+
+
 # Zaopatrzenie
 ## Kopalnia
 ## Tartak
